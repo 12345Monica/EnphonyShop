@@ -1,0 +1,19 @@
+.banner {
+  background: rgb(255, 0, 119);
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: -webkit-sticky;
+  top: 0;
+  z-index: 20;
+
+}
+
+.text-btn {
+  color: white !important;
+}
+
+.text-btn {
+  row-gap: inherit;
+}
